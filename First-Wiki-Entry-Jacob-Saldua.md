@@ -1,0 +1,3 @@
+Welcome to the ProjectLab2Group3 wiki!
+http://www.control.tu-berlin.de/images/7/7a/Lou2012_msc.pdf
+---------------This was an article I found concerning the kinematics behind the movement of omnidirectional bots, will be helpful for diving into the orientation of our bot and being able to track and get to the ball. More research was done on the omnidirectional wheels, and the proper components to make them work. - Jacob Saldua
