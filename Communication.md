@@ -1,0 +1,1 @@
+MQTT (Message Queuing Telemetry Transport) is communication protocol used for arduino by communicating through wifi by using an esp8266. The esp8266 connect to a server on a raspberry pi submit topics and messages for the rest of the arduino to read through serial.
